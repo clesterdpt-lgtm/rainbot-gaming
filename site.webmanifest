@@ -1,17 +1,29 @@
 {
-  "name": "Rainbot Network",
+  "name": "Rainbot",
   "short_name": "Rainbot",
-  "description": "Free browser games, fake headlines, scores, and deeply unserious internet culture.",
+  "description": "Indie studio site for Rainbot and Tardigrade Sim: Micro Mayhem.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#05070d",
-  "theme_color": "#05070d",
+  "background_color": "#f6f0e4",
+  "theme_color": "#0c2f36",
   "categories": ["games", "entertainment"],
   "icons": [
     {
-      "src": "assets/img/avatars/rainbot-avatar-01-rainbot.png",
-      "sizes": "256x256",
+      "src": "assets/img/tardigrade-sim/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/img/icon-512.png",
+      "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     }

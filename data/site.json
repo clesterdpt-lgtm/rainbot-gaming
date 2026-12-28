@@ -1,0 +1,30 @@
+{
+  "studio": {
+    "name": "Rainbot",
+    "tagline": "Playful games for curious humans.",
+    "owner": "Chris",
+    "url": "https://rainbot.games",
+    "contactEmail": "hello@rainbot.games",
+    "pressEmail": "press@rainbot.games",
+    "contactEmailNote": "Published on the previous rainbot.games site.",
+    "pressEmailNote": "Published on the previous rainbot.games site."
+  },
+  "moreGamesNote": "More games are in the works.",
+  "games": [
+    {
+      "id": "tardigrade-sim-micro-mayhem",
+      "title": "Tardigrade Sim: Micro Mayhem",
+      "shortTitle": "Tardigrade Sim",
+      "status": "coming-soon",
+      "statusLabel": "Coming soon",
+      "featured": true,
+      "href": "/games/tardigrade-sim.html",
+      "cover": "/assets/img/tardigrade-sim/pond.webp",
+      "coverAlt": "The Pond in Tardigrade Sim: Micro Mayhem, with lily pads, tiny houses, and tall reeds.",
+      "summary": "A family-friendly physics comedy sandbox. You play an indestructible tardigrade causing harmless chaos.",
+      "platforms": ["Windows", "Linux", "macOS"],
+      "plannedPlatforms": ["Android"],
+      "stores": []
+    }
+  ]
+}

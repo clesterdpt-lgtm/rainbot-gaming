@@ -16,14 +16,14 @@
   <meta name="twitter:title" content="Rainbot — Indie games with a wink" />
   <meta name="twitter:description" content="Rainbot is an indie studio making playful, family-friendly games. First up: Tardigrade Sim: Micro Mayhem." />
   <meta name="twitter:image" content="https://rainbot.games/assets/img/rainbot-social.png" />
-  <meta name="theme-color" content="#0c2f36" />
+  <meta name="theme-color" content="#05070d" />
   <link rel="manifest" href="/site.webmanifest" />
-  <link rel="icon" href="/assets/img/tardigrade-sim/icon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/assets/img/rainbot/mascot.png" type="image/png" />
   <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" />
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@500;700;800&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Inter:wght@400;600;800;900&family=JetBrains+Mono:wght@400;700;800&family=Press+Start+2P&display=swap" />
   <link rel="stylesheet" href="/assets/css/site.css" />
 </head>
 <body>
@@ -31,8 +31,11 @@
   <header class="site-header">
     <div class="wrap site-header__inner">
       <a class="brand" href="/">
-        <img src="/assets/img/tardigrade-sim/icon.svg" width="42" height="42" alt="" />
-        Rainbot
+        <img src="/assets/img/rainbot/mascot.png" width="52" height="52" alt="" />
+        <span class="brand__text">
+          <span class="brand__name">Rainbot</span>
+          <span class="brand__sub">Indie studio</span>
+        </span>
       </a>
       <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
         <span></span>
@@ -48,21 +51,32 @@
 
   <main id="main">
     <section class="hero">
-      <div class="wrap hero__grid">
-        <div>
-          <p class="eyebrow">Indie studio <span class="badge">Coming soon</span></p>
-          <h1>Tiny hero. Harmless chaos.</h1>
-          <p class="lede">Rainbot makes playful, family-friendly games. First up is <strong>Tardigrade Sim: Micro Mayhem</strong>, a physics comedy sandbox where you play an indestructible tardigrade.</p>
-          <div class="hero__actions">
-            <a class="btn btn--primary" href="/games/tardigrade-sim.html">Meet the tardigrade</a>
-            <a class="btn btn--ghost" href="/press.html">Press kit</a>
+      <div class="wrap">
+        <div class="hero__stage">
+          <div class="hero__scan" aria-hidden="true"></div>
+          <div class="hero__grid">
+            <div>
+              <p class="eyebrow">Indie studio <span class="badge">Coming soon</span></p>
+              <h1><span class="w1">Tiny hero.</span> <span class="w2">Harmless</span> <span class="w3">chaos.</span></h1>
+              <p class="lede">Rainbot makes playful, family-friendly games with a wink. First up is Tardigrade Sim: Micro Mayhem, a physics comedy sandbox starring one indestructible tardigrade.</p>
+              <div class="hero__actions">
+                <a class="btn btn--primary" href="/games/tardigrade-sim.html">Meet the tardigrade</a>
+                <a class="btn btn--ghost" href="/press.html">Press kit</a>
+              </div>
+              <div class="hero__status" aria-label="Studio status">
+                <span><i></i>Studio online</span>
+                <span>Family-friendly</span>
+                <span>Coming soon</span>
+              </div>
+            </div>
+            <div class="hero__art">
+              <img class="hero__mascot" src="/assets/img/rainbot/mascot-hero.png" width="430" height="300" alt="Rainbot, the studio mascot, a smiling pixel robot giving a rock-on pose." />
+              <div class="hero__frame">
+                <img src="/assets/img/tardigrade-sim/pond.webp" width="1600" height="900" alt="The Pond: lily pads, tiny houses, reeds, and a bright cartoon shoreline." />
+              </div>
+              <img class="hero__sticker" src="/assets/img/tardigrade-sim/tardigrade.png" width="512" height="512" alt="The tardigrade hero, a round pink water bear with big eyes." />
+            </div>
           </div>
-        </div>
-        <div class="hero__art">
-          <div class="hero__frame">
-            <img src="/assets/img/tardigrade-sim/pond.webp" width="1600" height="900" alt="The Pond: lily pads, tiny houses, reeds, and a bright cartoon shoreline." />
-          </div>
-          <img class="hero__sticker" src="/assets/img/tardigrade-sim/tardigrade.png" width="512" height="512" alt="The tardigrade hero, a round pink water bear with big eyes." />
         </div>
       </div>
     </section>
@@ -86,7 +100,7 @@
             </div>
           </a>
           <div class="note-card">
-            <h3>More to splash into</h3>
+            <h3>More games cooking</h3>
             <p class="muted">More games are in the works.</p>
           </div>
         </div>
@@ -104,9 +118,12 @@
             <a class="btn btn--ghost" href="/about.html">About Rainbot</a>
           </div>
         </div>
-        <div class="panel">
-          <h3>What we care about</h3>
-          <p class="muted">Readable comedy, couch-friendly play, and chaos that stays kind. Keyboard, gamepad, and friends on the sofa all belong here.</p>
+        <div class="panel mascot-panel">
+          <img src="/assets/img/rainbot/pro-bot.png" width="260" height="125" alt="Rainbot mascot giving a cheerful thank-you." />
+          <div>
+            <h3>What we care about</h3>
+            <p class="muted">Readable comedy, couch-friendly play, and chaos that stays kind. Keyboard, gamepad, and friends on the sofa all belong here.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -132,7 +149,7 @@
 
   <footer class="site-footer">
     <div class="wrap site-footer__inner">
-      <div>Rainbot · Playful games for curious humans.</div>
+      <div class="site-footer__brand"><img src="/assets/img/rainbot/mascot.png" width="36" height="36" alt="" /> Rainbot · Playful games for curious humans.</div>
       <div>
         <a href="/games/tardigrade-sim.html">Tardigrade Sim</a>
         <a href="/about.html">About</a>

@@ -5,14 +5,14 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f6f0e4",
-  "theme_color": "#0c2f36",
+  "background_color": "#05070d",
+  "theme_color": "#05070d",
   "categories": ["games", "entertainment"],
   "icons": [
     {
-      "src": "assets/img/tardigrade-sim/icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "assets/img/rainbot/mascot.png",
+      "sizes": "256x256",
+      "type": "image/png",
       "purpose": "any"
     },
     {

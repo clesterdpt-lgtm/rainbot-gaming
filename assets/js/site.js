@@ -101,7 +101,7 @@
     });
     if (data.moreGamesNote) {
       const note = el("div", "note-card");
-      note.append(el("h3", "", "More to splash into"));
+      note.append(el("h3", "", "More games cooking"));
       note.append(el("p", "muted", data.moreGamesNote));
       mount.append(note);
     }

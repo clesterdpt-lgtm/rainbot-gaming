@@ -13,3 +13,5 @@ jobs:
       - uses: actions/checkout@v4
       - name: Run static security guardrails
         run: bash scripts/security-prepublish-check.sh
+      - name: Check studio site
+        run: python3 tests/check_site.py

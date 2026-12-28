@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#207a84"/>
+      <stop offset="100%" stop-color="#0b343c"/>
+    </radialGradient>
+    <linearGradient id="body" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffb6a3"/>
+      <stop offset="55%" stop-color="#ff8c78"/>
+      <stop offset="100%" stop-color="#e46b5c"/>
+    </linearGradient>
+    <linearGradient id="crown" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffe77a"/>
+      <stop offset="100%" stop-color="#e59a1a"/>
+    </linearGradient>
+  </defs>
+  <!-- Pond badge -->
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="url(#bg)" stroke="#f6d878" stroke-width="5"/>
+  <rect x="9" y="9" width="110" height="110" rx="22" fill="none" stroke="#39a2a8" stroke-width="2" opacity="0.55"/>
+  <!-- Pond bubbles -->
+  <circle cx="24" cy="28" r="7" fill="#9ff0f0" opacity="0.28"/>
+  <circle cx="22" cy="26" r="2" fill="#ffffff" opacity="0.65"/>
+  <circle cx="104" cy="34" r="5" fill="#9ff0f0" opacity="0.25"/>
+  <circle cx="103" cy="32.5" r="1.5" fill="#ffffff" opacity="0.65"/>
+  <circle cx="96" cy="98" r="6" fill="#9ff0f0" opacity="0.22"/>
+  <circle cx="28" cy="96" r="4" fill="#9ff0f0" opacity="0.22"/>
+  <!-- Ground shadow -->
+  <ellipse cx="64" cy="102" rx="34" ry="7" fill="#062026" opacity="0.55"/>
+  <!-- Back & side stubby tardigrade legs -->
+  <g fill="#e46b5c" stroke="#7c2f2d" stroke-width="3" stroke-linejoin="round">
+    <ellipse cx="34" cy="91" rx="9" ry="7" transform="rotate(-18 34 91)"/>
+    <ellipse cx="94" cy="91" rx="9" ry="7" transform="rotate(18 94 91)"/>
+    <ellipse cx="46" cy="95" rx="9" ry="7" transform="rotate(-8 46 95)"/>
+    <ellipse cx="82" cy="95" rx="9" ry="7" transform="rotate(8 82 95)"/>
+  </g>
+  <!-- Plump segmented tardigrade body -->
+  <path d="M 32 76 C 28 56 36 38 64 38 C 92 38 100 56 96 76 C 92 92 78 96 64 96 C 50 96 36 92 32 76 Z"
+        fill="url(#body)" stroke="#7c2f2d" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Soft belly highlight -->
+  <ellipse cx="64" cy="79" rx="22" ry="11" fill="#ffd2c4" opacity="0.55"/>
+  <!-- Cute dorsal segments -->
+  <path d="M 41 50 Q 64 43 87 50" fill="none" stroke="#d95c4e" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  <path d="M 36 62 Q 64 56 92 62" fill="none" stroke="#d95c4e" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/>
+  <!-- Tiny playful gold crown -->
+  <path d="M 48 41 L 51 24 L 59 33 L 64 21 L 69 33 L 77 24 L 80 41 Z"
+        fill="url(#crown)" stroke="#7c4810" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="64" cy="34" r="2.6" fill="#ff5a6e"/>
+  <!-- Big googly eyes -->
+  <g>
+    <circle cx="51" cy="64" r="10.5" fill="#ffffff" stroke="#472124" stroke-width="3"/>
+    <circle cx="77" cy="64" r="10.5" fill="#ffffff" stroke="#472124" stroke-width="3"/>
+    <!-- Slightly asymmetrical googly pupils for mischief -->
+    <circle cx="53.5" cy="63" r="5" fill="#1e1b26"/>
+    <circle cx="75.5" cy="65.5" r="5" fill="#1e1b26"/>
+    <circle cx="55.5" cy="60.5" r="2" fill="#ffffff"/>
+    <circle cx="77.5" cy="63" r="2" fill="#ffffff"/>
+  </g>
+  <!-- Snout O-mouth (classic tardigrade snout) -->
+  <ellipse cx="64" cy="76" rx="6.5" ry="5.5" fill="#ff9e8c" stroke="#7c2f2d" stroke-width="2.5"/>
+  <ellipse cx="64" cy="76" rx="3" ry="2.4" fill="#6b2226"/>
+  <!-- Rosy cheeks -->
+  <ellipse cx="40" cy="74" rx="4.5" ry="2.8" fill="#ff5f7e" opacity="0.5"/>
+  <ellipse cx="88" cy="74" rx="4.5" ry="2.8" fill="#ff5f7e" opacity="0.5"/>
+</svg>

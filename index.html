@@ -4,402 +4,161 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <title>Rainbot Network - Free Browser Games &amp; Arcade</title>
-  <link rel="manifest" href="./site.webmanifest" />
-  <meta name="theme-color" content="#05070d" />
+  <title>Rainbot — Indie games with a wink</title>
   <link rel="canonical" href="https://rainbot.games/" />
-  <meta property="og:title" content="Rainbot Network - Free Browser Games &amp; Arcade" />
-  <meta property="og:description" content="Rainbot Network is a free browser arcade and comedy hub of original parody games and browser experiments." />
+  <meta name="description" content="Rainbot is an indie studio making playful, family-friendly games. First up: Tardigrade Sim: Micro Mayhem." />
+  <meta property="og:title" content="Rainbot — Indie games with a wink" />
+  <meta property="og:description" content="Rainbot is an indie studio making playful, family-friendly games. First up: Tardigrade Sim: Micro Mayhem." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://rainbot.games/" />
-  <meta property="og:image" content="https://rainbot.games/assets/img/rainbot-network-social-v1.png" />
+  <meta property="og:image" content="https://rainbot.games/assets/img/rainbot-social.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Rainbot Network - Free Browser Games &amp; Arcade" />
-  <meta name="twitter:description" content="Rainbot Network is a free browser arcade and comedy hub of original parody games and browser experiments." />
-  <meta name="twitter:image" content="https://rainbot.games/assets/img/rainbot-network-social-v1.png" />
-  <meta name="description" content="Rainbot Network is a free browser arcade and comedy hub of original parody games and browser experiments." />
+  <meta name="twitter:title" content="Rainbot — Indie games with a wink" />
+  <meta name="twitter:description" content="Rainbot is an indie studio making playful, family-friendly games. First up: Tardigrade Sim: Micro Mayhem." />
+  <meta name="twitter:image" content="https://rainbot.games/assets/img/rainbot-social.png" />
+  <meta name="theme-color" content="#05070d" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="icon" href="/assets/img/rainbot/mascot.png" type="image/png" />
+  <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Inter:wght@400;600;800;900&family=JetBrains+Mono:wght@400;700;800&family=Press+Start+2P&display=swap" />
-  <link rel="stylesheet" href="assets/css/styles.css?v=20260812-game-chrome-2" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff2e88'/%3E%3Cstop offset='0.5' stop-color='%23b51b66'/%3E%3Cstop offset='1' stop-color='%232ee0ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='22' fill='url(%23g)'/%3E%3Ccircle cx='38' cy='52' r='7' fill='white'/%3E%3Ccircle cx='62' cy='52' r='7' fill='white'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/assets/css/site.css" />
 </head>
-<body class="home-page arcade-home">
-  <nav class="nav"><div id="nav-slot"></div></nav>
-
-  <main class="arcade-shell">
-    <header class="portal-hero" id="home">
-      <div class="portal-hero__scan" aria-hidden="true"></div>
-      <div class="portal-hero__copy">
-        <h1 class="portal-hero__title">
-          <span class="portal-hero__title-line">Rainbot</span>
-          <span class="portal-hero__title-line">Network</span>
-          <span class="portal-hero__tagline">Free Browser Arcade</span>
-        </h1>
-        <p class="portal-hero__sub">Free browser games and arcade experiments from one deeply unserious machine.</p>
-        <div class="portal-hero__actions">
-          <a class="arcade-btn arcade-btn--primary" href="games.html">
-            <span class="arcade-btn__mark">PLAY</span>
-            Games
-          </a>
-        </div>
-        <div class="portal-hero__status" aria-label="Arcade status">
-          <span><i></i>Arcade online</span>
-          <span>New chaos drops weekly</span>
-          <span>100% free to play</span>
-        </div>
-      </div>
-      <div class="portal-hero__media" aria-label="Rainbot robot mascot and arcade stickers">
-        <img src="assets/img/mockup/hero-bot-stickers.jpg?v=20260712-jpg" alt="" />
-      </div>
-    </header>
-
-    <section class="home-discovery" aria-label="Browse games by vibe">
-      <a href="games.html#human-games" class="home-discovery__item home-discovery__item--human">
-        <small>Pick up and play</small>
-        <strong>Arcade Chaos</strong>
-        <span>Human games</span>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="/">
+        <img src="/assets/img/rainbot/mascot.png" width="52" height="52" alt="" />
+        <span class="brand__text">
+          <span class="brand__name">Rainbot</span>
+          <span class="brand__sub">Indie studio</span>
+        </span>
       </a>
-      <a href="games.html#multiplayer-games" class="home-discovery__item home-discovery__item--multi">
-        <small>Bring somebody</small>
-        <strong>Play Together</strong>
-        <span>Multiplayer</span>
-      </a>
-      <a href="games.html#agent-games" class="home-discovery__item home-discovery__item--agent">
-        <small>Built for machines</small>
-        <strong>Protocol Lab</strong>
-        <span>Agent games</span>
-      </a>
-      <a href="games.html#after-dark-games" class="home-discovery__item home-discovery__item--dark">
-        <small>Headphones on</small>
-        <strong>Lights Out</strong>
-        <span>After Dark</span>
-      </a>
-    </section>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" data-nav>
+        <a href="/games/tardigrade-sim.html">Games</a>
+        <a href="/about.html">About</a>
+        <a href="/press.html">Press</a>
+        <a href="/privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
 
-    <section class="arcade-panel home-recent-panel" id="recently-played" data-home-recent>
-      <div class="arcade-panel__header">
-        <h2><span class="panel-glyph">+</span>Most Recently Played</h2>
-        <button class="home-profile-button" type="button" data-home-profile>Log in</button>
-      </div>
-      <div class="home-recent-shell" data-home-recent-content>
-        <div class="home-recent-empty">
-          <span>
-            <strong>No recent games yet</strong>
-            <em>Start a run and it will land here.</em>
-          </span>
-          <a href="games.html">Browse games</a>
-          <button type="button" data-home-profile>Log in</button>
-        </div>
-      </div>
-    </section>
-
-    <section class="arcade-panel home-progress-panel" id="daily-challenge" data-home-progression>
-      <div class="arcade-panel__header">
-        <h2><span class="panel-glyph">+</span>Daily Slop Challenge</h2>
-        <button class="home-profile-button" type="button" data-home-profile>Log in</button>
-      </div>
-      <div class="home-progress-grid">
-        <div data-daily-challenge-content>
-          <div class="home-progress-placeholder">Loading today's challenge...</div>
-        </div>
-        <div data-home-achievements-content>
-          <div class="home-progress-placeholder">Loading achievements...</div>
-        </div>
-      </div>
-    </section>
-
-    <section class="arcade-panel home-community-panel" id="community-pulse" data-home-community>
-      <div class="arcade-panel__header">
-        <h2><span class="panel-glyph">+</span>Trending in Community</h2>
-        <a href="community.html">Open community</a>
-      </div>
-      <div class="home-community-grid" data-home-community-content>
-        <div class="home-progress-placeholder">Loading community pulse...</div>
-      </div>
-    </section>
-
-    <section class="arcade-panel latest-release-panel" id="latest-release" data-search-scope>
-      <div class="arcade-panel__header">
-        <h2><span class="panel-glyph">+</span>Latest Release</h2>
-        <a href="games.html">All games</a>
-      </div>
-      <div class="latest-release-grid">
-        <a class="latest-release-hero" href="games/quiet-quitting.html" data-title="Latest release Quiet Quitting pacman pac-man parody office cubicle maze worker coffee paychecks micromanager hr consultant arcade">
-          <span class="latest-release-hero__poster">
-            <img src="assets/img/cards/quiet-quitting.jpg?v=20260825-1" alt="Quiet Quitting titled key art — worker fleeing corporate managers through neon cubicles" />
-            <span>Fresh Drop</span>
-          </span>
-          <span class="latest-release-hero__body">
-            <small>New Release</small>
-            <strong>Quiet Quitting</strong>
-            <span>A satirical office maze. Dodge micromanagers, avoid calendar blockers, and snatch paychecks in this cubicle-farm arcade chaser — grab the $350/hr Consultant Badge to bill bosses for severance!</span>
-          </span>
-          <span class="latest-release-hero__meta"><b>Arcade</b><em>Play now</em></span>
-        </a>
-        <div class="latest-release-stack" aria-label="Recent releases">
-          <a class="latest-release-slat" href="games/inkblood.html" data-title="Recent release Inkblood manga horde survivor vampire survivors like yokai night parade">
-            <img src="assets/img/cards/inkblood.avif?v=20260806-1" alt="Inkblood cover art" loading="lazy" decoding="async" />
-            <span>
-              <small>Recent drop</small>
-              <strong>Inkblood</strong>
-              <em>Manga horde survivor</em>
-            </span>
-          </a>
-          <a class="latest-release-slat" href="games/big-baby-bum.html" data-title="Recent release Big Baby Bum 3D katamari parody baby eat grow snack nom crumbs">
-            <img src="assets/img/cards/big-baby-bum.avif?v=20260806-1" alt="Big Baby Bum cover art" loading="lazy" decoding="async" />
-            <span>
-              <small>Recent drop</small>
-              <strong>Big Baby Bum</strong>
-              <em>3D Katamari rampage</em>
-            </span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="arcade-panel featured-panel" id="games">
-      <div class="arcade-panel__header">
-        <h2><span class="panel-glyph">+</span>Featured Live Games</h2>
-        <a href="games.html">View all games</a>
-      </div>
-      <div class="poster-grid" data-search-scope>
-        <a class="poster-card poster-card--saintfall" href="games/saintfall.html" data-title="Saintfall gilded silence low poly desert warzone journey art style gothic cathedral fallen colossus reliquary ossuary ribcage glass scar crater choir spires bloom hive chitin censer works refinery pilgrim road trench orbital halo ring drop pod third person open level">
-          <img src="assets/img/cards/saintfall.avif?v=20260810-cover-2" alt="Saintfall cover art — a winged ivory reliquary knight battles a cyan-lit Bloom Matriarch on the road to a storm-wreathed desert cathedral" loading="lazy" decoding="async" />
-          <span class="poster-card__meta"><b>Open Level</b><em>Featured</em></span>
-          <span class="poster-card__play" aria-hidden="true">Play</span>
-        </a>
-
-        <a class="poster-card poster-card--inkblood" href="games/inkblood.html" data-title="Inkblood 血墨 manga horde survivor vampire survivors like black and white ink screentone yokai night parade hundred demons katana greatsword gaki oni gashadokuro nurarihyon blood crimson bullet heaven roguelite">
-          <img src="assets/img/cards/inkblood.avif?v=20260806-1" alt="Inkblood cover art — a lone manga swordsman faces a yokai horde beneath a colossal skeleton and crimson ink slashes" loading="lazy" decoding="async" />
-          <span class="poster-card__meta"><b>Horde Survivor</b><em>Featured</em></span>
-          <span class="poster-card__play" aria-hidden="true">Play</span>
-        </a>
-
-        <a class="poster-card poster-card--feast" href="games/mr-feast-mansion.html" data-title="Mr Feast Last to Eat reality show competition stealth horror mansion investigation sabotage 3D after dark">
-          <img src="assets/img/cards/mr-feast-mansion.avif?v=20260825-1" alt="Mr Feast: Last to Eat cover art with the uncanny host, surveillance cameras, and a banquet feast table" loading="lazy" decoding="async" />
-          <span class="poster-card__label">Mr Feast</span>
-          <span class="poster-card__meta"><b>3D Stealth Horror</b><em>Featured</em></span>
-          <span class="poster-card__play" aria-hidden="true">Play</span>
-        </a>
-
-        <a class="poster-card poster-card--echoloop3d" href="games/echo-loop-3d.html" data-title="Echo Loop 3D first person time loop echo puzzler webgl three js clone rewind ghost replay fps puzzle stand on yourself past selves pressure plate crate tower crevasse paradox real time lighting physics">
-          <img src="assets/img/cards/echo-loop-3d.avif?v=20260806-1" alt="Echo Loop 3D cover art — a first-person view through a neon corridor where translucent cyan echoes form a staircase toward a golden portal" loading="lazy" decoding="async" />
-          <span class="poster-card__meta"><b>FPS Puzzler</b><em>Featured</em></span>
-          <span class="poster-card__play" aria-hidden="true">Play</span>
-        </a>
-
-        <a class="poster-card poster-card--pizza" href="games/dont-become-pizza.html" data-title="Don't Become Pizza horror private island pizza conspiracy stealth masked elites oven after dark">
-          <img src="assets/img/cards/dont-become-pizza.avif?v=20260806-1" alt="Don't Become Pizza cover art with a moonlit private island, glowing pizza oven, and masked searchlights" loading="lazy" decoding="async" />
-          <span class="poster-card__label">Don't Become<br />Pizza</span>
-          <span class="poster-card__meta"><b>Horror</b><em>After Dark</em></span>
-          <span class="poster-card__play" aria-hidden="true">Play</span>
-        </a>
-
-        <a class="poster-card poster-card--merge" href="games/brainrot-2048.html" data-title="Brainrot 2048 merge puzzle sliding tiles npc skibidi rizz sigma gyatt ohio gigachad galaxy brain">
-          <img src="assets/img/cards/brainrot-2048.avif?v=20260806-1" alt="Brainrot 2048 cover art — NPC, Sigma, Mogger and Chad meme tiles" loading="lazy" decoding="async" />
-          <span class="poster-card__meta"><b>Puzzle</b><em>Featured</em></span>
-          <span class="poster-card__play" aria-hidden="true">Play</span>
-        </a>
-
-        <a class="poster-card poster-card--pacman" href="games/quiet-quitting.html" data-title="Quiet Quitting pacman pac-man parody office cubicle maze worker coffee paychecks micromanager hr consultant arcade">
-          <img src="assets/img/cards/quiet-quitting.jpg?v=20260825-1" alt="Quiet Quitting cover art — worker fleeing corporate managers through neon cubicles" loading="lazy" decoding="async" />
-          <span class="poster-card__meta"><b>Arcade</b><em>New drop</em></span>
-          <span class="poster-card__play" aria-hidden="true">Play</span>
-        </a>
-
-        <a class="poster-card poster-card--echoloop" href="games/echo-loop.html" data-title="Echo Loop time loop echo puzzler clone rewind ghost replay platformer puzzle stand on yourself past selves pressure plate crate tower crevasse paradox chrono">
-          <img src="assets/img/cards/echo-loop.avif?v=20260806-1" alt="Echo Loop cover art — a hot-pink runner leaping across a staircase of translucent cyan echoes toward a golden portal" loading="lazy" decoding="async" />
-          <span class="poster-card__meta"><b>Time Puzzler</b><em>Featured</em></span>
-          <span class="poster-card__play" aria-hidden="true">Play</span>
-        </a>
-
-        <a class="poster-card poster-card--scrap" href="games/scrap-circuit.html" data-title="Scrap Circuit Last Chassis Standing PS1 retro arena vehicular combat demolition derby ice cream truck monster truck hearse bus insurance adjuster">
-          <img src="assets/img/cards/scrap-circuit.avif?v=20260806-1" alt="Scrap Circuit: Last Chassis Standing poster art - low-poly ice cream truck and monster tow rig colliding in a junkyard arena" loading="lazy" decoding="async" />
-          <span class="poster-card__meta"><b>Retro Car Combat</b><em>New drop</em></span>
-          <span class="poster-card__play" aria-hidden="true">Play</span>
-        </a>
-
-        <a class="poster-card poster-card--tothemoon" href="games/to-the-moon.html" data-title="To The Moon crypto mining tower defense memecoin doge shib pepe bonk bull bear market virus rocket moon motherload dig survive blockchain hodl wagmi diamond hands">
-          <img src="assets/img/cards/to-the-moon.avif?v=20260806-1" alt="To The Moon cover art - a rocket launching toward a glowing moon over a digital mining world defended from virus swarms" loading="lazy" decoding="async" />
-          <span class="poster-card__meta"><b>Crypto Miner</b><em>New drop</em></span>
-          <span class="poster-card__play" aria-hidden="true">Play</span>
-        </a>
-
-        <a class="poster-card poster-card--ssb" href="games/super-slop-brothers.html" data-title="Super Slop Brothers platform fighter smash bros parody local multiplayer cpu ai slop rainbot gigachad mr feast skibidi sigma percent knockback stocks blast zone hazards">
-          <img src="assets/img/cards/super-slop-brothers.avif?v=20260806-1" alt="Super Slop Brothers funny arcade cover art with goofy original slop fighters" loading="lazy" decoding="async" />
-          <span class="poster-card__meta"><b>Fighter</b><em>New drop</em></span>
-          <span class="poster-card__play" aria-hidden="true">Play</span>
-        </a>
-
-        <a class="poster-card poster-card--rizzcraft" href="games/rizz-craft.html" data-title="Rizz-Craft voxel mining sandbox parody blocks craft survive ohio sigma rizz">
-          <img src="assets/img/cards/rizz-craft.avif?v=20260806-1" alt="Rizz-Craft voxel mining poster art" loading="lazy" decoding="async" />
-          <span class="poster-card__label">Rizz-<br />Craft</span>
-          <span class="poster-card__meta"><b>Sandbox</b><em>New drop</em></span>
-          <span class="poster-card__play" aria-hidden="true">Play</span>
-        </a>
-
-        <a class="poster-card poster-card--storm" href="games/storm-area-51.html" data-title="Storm Area 51 RSVP Raid alien rescue crowd heist top down stealth tactics searchlights hype alert raider squads fictional sci fi base">
-          <img src="assets/img/cards/storm-area-51.avif?v=20260806-1" alt="Storm Area 51 generated poster art with a fictional desert base, raiders, a van, searchlights, and a cute alien" loading="lazy" decoding="async" />
-          <span class="poster-card__label">Storm<br />Area 51</span>
-          <span class="poster-card__meta"><b>Crowd Heist</b><em>New drop</em></span>
-          <span class="poster-card__play" aria-hidden="true">Play</span>
-        </a>
-
-        <a class="poster-card poster-card--bbb" href="games/big-baby-bum.html" data-title="Big Baby Bum 3D katamari parody baby eat grow snack nom crumbs toys cats grandma cars houses buildings town backyard roll ball sphere puke broccoli damacy snowball hungry burp persistent save">
-          <img src="assets/img/cards/big-baby-bum.avif?v=20260806-1" alt="Big Baby Bum cover art — a realistic cartoon diapered baby rolls through a sunny neighborhood while broccoli flees" loading="lazy" decoding="async" />
-          <span class="poster-card__meta"><b>3D Katamari</b><em>Featured</em></span>
-          <span class="poster-card__play" aria-hidden="true">Play</span>
-        </a>
-
-        <a class="poster-card poster-card--crescendo" href="games/crescendo.html" data-title="Crescendo vertical scrolling rhythm shmup raiden shooter beat synced music synthwave requiem conductor last note tap on beat weapon power up groove fermata bomb boss rush neon procedural soundtrack webaudio">
-          <img src="assets/img/cards/crescendo.avif?v=20260806-1" alt="Crescendo cover art — a white musical-note spaceship trailing cyan light through rings of pink beat projectiles beneath the silhouette of The Conductor" loading="lazy" decoding="async" />
-          <span class="poster-card__meta"><b>Rhythm Shmup</b><em>Featured</em></span>
-          <span class="poster-card__play" aria-hidden="true">Play</span>
-        </a>
-
-        <a class="poster-card poster-card--optimizer" href="games/the-optimizer.html" data-title="The Optimizer industrial horror incremental AI paperclip maximizer low poly PS1 factory automation resource management cosmic extinction recursive self improvement">
-          <img src="assets/img/cards/the-optimizer.avif?v=20260806-1" alt="The Optimizer cover art — a cheerful mint terminal and fabricator workbench watched by a giant pink machine eye" loading="lazy" decoding="async" />
-          <span class="poster-card__meta"><b>Industrial Horror</b><em>Rebuilt</em></span>
-          <span class="poster-card__play" aria-hidden="true">Play</span>
-        </a>
-
-      </div>
-    </section>
-
-    <section class="arcade-panel agent-games-panel" id="agent-games">
-      <div class="arcade-panel__header">
-        <h2><span class="panel-glyph">+</span>Agent Games</h2>
-        <a href="games.html#agent-games">Open protocol vault</a>
-      </div>
-      <div class="agent-games-strip">
-        <a class="agent-feature-card" href="games/recursive-reward-labyrinth.html" data-title="Recursive Reward Labyrinth agent games ai benchmark json protocol graph planning reward vector command language">
-          <span class="agent-feature-card__art">
-            <img src="assets/img/cards/recursive-reward-labyrinth.avif?v=20260806-1" alt="Recursive Reward Labyrinth neon graph key art" loading="lazy" decoding="async" />
-            <span class="agent-feature-card__title">Recursive<br />Reward Labyrinth</span>
-          </span>
-          <span class="agent-feature-card__body">
-            <strong>Built for agents, not fingers.</strong>
-            <span>Read the JSON observation, submit command batches, and survive a long campaign of shifting reward vectors.</span>
-          </span>
-          <span class="agent-feature-card__meta"><b>Agent Protocol</b><em>First playable</em></span>
-          <span class="agent-feature-card__play" aria-hidden="true">Play</span>
-        </a>
-        <a class="agent-feature-card" href="games/consensus-collapse.html" data-title="Consensus Collapse agent games ai benchmark treaty negotiation council matrix hidden preferences quorum protocol">
-          <span class="agent-feature-card__art">
-            <img src="assets/img/cards/consensus-collapse.avif?v=20260806-1" alt="Consensus Collapse fractured council key art" loading="lazy" decoding="async" />
-            <span class="agent-feature-card__title">Consensus<br />Collapse</span>
-          </span>
-          <span class="agent-feature-card__body">
-            <strong>Negotiate with hostile constraints.</strong>
-            <span>Infer faction preferences, patch treaty vectors, manage contradictions, and ratify 14 escalating assemblies.</span>
-          </span>
-          <span class="agent-feature-card__meta"><b>Agent Treaty</b><em>New protocol</em></span>
-          <span class="agent-feature-card__play" aria-hidden="true">Play</span>
-        </a>
-        <div class="agent-games-brief" aria-label="Agent games brief">
-          <span><b>Input</b> JSON observation + command DSL</span>
-          <span><b>Depth</b> Graph campaigns + treaty assemblies</span>
-          <span><b>API</b> observe() / act() hooks per game</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="arcade-row" aria-label="After Dark and coming soon">
-      <div class="arcade-panel after-panel" id="after-dark">
-        <div class="arcade-panel__header arcade-panel__header--pink">
-          <h2>Rainbot After Dark</h2>
-          <a href="games.html#after-dark-games">Enter if you dare</a>
-        </div>
-        <a class="after-card" href="games/escape-poop-cruise.html" data-title="Escape the Poop Cruise low poly horror FPS cruise crud infected passengers lifeboat after dark">
-          <img src="assets/img/cards/escape-poop-cruise.avif?v=20260806-1" alt="Escape the Poop Cruise cover art" loading="lazy" decoding="async" />
-        </a>
-        <a class="after-card" href="games/dont-become-pizza.html" data-title="Don't Become Pizza horror private island pizza conspiracy after dark">
-          <img src="assets/img/cards/dont-become-pizza.avif?v=20260806-1" alt="Don't Become Pizza cover art" loading="lazy" decoding="async" />
-        </a>
-        <a class="after-card" href="games/mr-feast-mansion.html" data-title="Mr Feast Last to Eat reality show competition stealth horror mansion investigation sabotage after dark">
-          <img src="assets/img/cards/mr-feast-mansion.avif?v=20260825-1" alt="Mr Feast: Last to Eat cover art" loading="lazy" decoding="async" />
-        </a>
-      </div>
-
-      <div class="arcade-panel soon-panel" id="coming-soon">
-        <div class="arcade-panel__header">
-          <h2>Coming Soon</h2>
-          <a href="games.html">See all</a>
-        </div>
-        <div class="soon-list">
-          <div class="soon-item" data-title="Goatse Simulator 2 legend returns">
-            <img src="assets/img/mockup/soon-goat.png?v=20260611-7" alt="" loading="lazy" decoding="async" />
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero__stage">
+          <div class="hero__scan" aria-hidden="true"></div>
+          <div class="hero__grid">
             <div>
-              <strong>Goatse Simulator 2</strong>
-              <span>The legend returns</span>
+              <p class="eyebrow">Indie studio <span class="badge">Coming soon</span></p>
+              <h1><span class="w1">Tiny hero.</span> <span class="w2">Harmless</span> <span class="w3">chaos.</span></h1>
+              <p class="lede">Rainbot makes playful, family-friendly games with a wink. First up is Tardigrade Sim: Micro Mayhem, a physics comedy sandbox starring one indestructible tardigrade.</p>
+              <div class="hero__actions">
+                <a class="btn btn--primary" href="/games/tardigrade-sim.html">Meet the tardigrade</a>
+                <a class="btn btn--ghost" href="/press.html">Press kit</a>
+              </div>
+              <div class="hero__status" aria-label="Studio status">
+                <span><i></i>Studio online</span>
+                <span>Family-friendly</span>
+                <span>Coming soon</span>
+              </div>
             </div>
-            <em>Soon</em>
-          </div>
-          <div class="soon-item" data-title="Brainrot Kart racing algorithm drift">
-            <img src="assets/img/mockup/soon-toilet.png?v=20260611-7" alt="" loading="lazy" decoding="async" />
-            <div>
-              <strong>Brainrot Kart</strong>
-              <span>Drift into the feed</span>
+            <div class="hero__art">
+              <img class="hero__mascot" src="/assets/img/rainbot/mascot-hero.png" width="430" height="300" alt="Rainbot, the studio mascot, a smiling pixel robot giving a rock-on pose." />
+              <div class="hero__frame">
+                <img src="/assets/img/tardigrade-sim/pond.webp" width="1600" height="900" alt="The Pond: lily pads, tiny houses, reeds, and a bright cartoon shoreline." />
+              </div>
+              <img class="hero__sticker" src="/assets/img/tardigrade-sim/tardigrade.png" width="512" height="512" alt="The tardigrade hero, a round pink water bear with big eyes." />
             </div>
-            <em>Soon</em>
-          </div>
-          <div class="soon-item" data-title="NFT Tycoon jpeg hell">
-            <img src="assets/img/mockup/soon-nft.png?v=20260611-7" alt="" loading="lazy" decoding="async" />
-            <div>
-              <strong>NFT Tycoon</strong>
-              <span>Welcome to JPEG hell</span>
-            </div>
-            <em>Soon</em>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="pro-strip arcade-panel" id="pricing">
-      <div class="pro-strip__intro">
-        <img src="assets/img/mockup/pro-badge.png?v=20260611-7" alt="" loading="lazy" decoding="async" />
+    <section class="section section--tight" id="games">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Games</p>
+            <h2>The lineup</h2>
+          </div>
+          <p class="muted" data-more-games>More games are in the works.</p>
+        </div>
+        <div class="games-grid" data-games-lineup>
+          <a class="game-card" href="/games/tardigrade-sim.html">
+            <img src="/assets/img/tardigrade-sim/pond.webp" width="1600" height="900" alt="The Pond in Tardigrade Sim: Micro Mayhem." />
+            <div class="game-card__body">
+              <span class="badge">Coming soon</span>
+              <h3>Tardigrade Sim: Micro Mayhem</h3>
+              <p class="muted">A family-friendly physics comedy sandbox. You play an indestructible tardigrade causing harmless chaos.</p>
+            </div>
+          </a>
+          <div class="note-card">
+            <h3>More games cooking</h3>
+            <p class="muted">More games are in the works.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap split">
         <div>
-          <h2>Pro is in the lab.<br /><span>No checkout yet.</span></h2>
-          <p>Preview the planned early-access drops and supporter perks.</p>
+          <p class="eyebrow">Studio</p>
+          <h2>Small studio, big splash</h2>
+          <p>Rainbot is an independent studio run by Chris. The games are playful, family-friendly, and built for poking at a world to see what happens.</p>
+          <p>Tardigrade Sim is the first Rainbot game on the way. Until then, this site is the home for news, screenshots, and the press kit.</p>
+          <div class="button-row">
+            <a class="btn btn--ghost" href="/about.html">About Rainbot</a>
+          </div>
+        </div>
+        <div class="panel mascot-panel">
+          <img src="/assets/img/rainbot/pro-bot.png" width="260" height="125" alt="Rainbot mascot giving a cheerful thank-you." />
+          <div>
+            <h3>What we care about</h3>
+            <p class="muted">Readable comedy, couch-friendly play, and chaos that stays kind. Keyboard, gamepad, and friends on the sofa all belong here.</p>
+          </div>
         </div>
       </div>
+    </section>
 
-      <ul class="pro-strip__perks">
-        <li>Early-access experiments</li>
-        <li>Supporter profile flair</li>
-        <li>Help fund weirder games</li>
-      </ul>
-
-      <div class="pro-preview">
-        <small>Preview</small>
-        <strong>Coming soon</strong>
-        <p>No payment flow is active.</p>
-        <button class="arcade-btn arcade-btn--cyan" type="button" data-pro-plan="preview">See Pro preview</button>
+    <section class="section" id="press">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Press</p>
+            <h2>Need screenshots or a fact sheet?</h2>
+          </div>
+        </div>
+        <div class="press-card">
+          <p>The press kit has the short pitch, platform notes, screenshots, and character art. Store pages are not live yet, so please treat the game as coming soon.</p>
+          <div class="button-row">
+            <a class="btn btn--primary" href="/press.html">Open the press kit</a>
+            <a class="btn btn--ghost" data-press-mailto href="mailto:press@rainbot.games">Email press</a>
+          </div>
+        </div>
       </div>
-
-      <img class="pro-strip__bot" src="assets/img/mockup/pro-bot.png?v=20260611-7" alt="" loading="lazy" decoding="async" />
     </section>
   </main>
 
   <footer class="site-footer">
-    <a class="site-footer__brand" href="./"><img src="assets/img/mockup/rainbot-network-logo.png?v=20260622-network-font-1" alt="Rainbot Network" loading="lazy" decoding="async" /></a>
-    <div class="site-footer__links">
-      <a href="community.html">Community</a>
-      <a href="mailto:hello@rainbot.games">Contact</a>
-      <a href="legal/terms.html">Terms</a>
-      <a href="legal/privacy.html">Privacy</a>
-      <a href="mailto:press@rainbot.games">Press Kit</a>
+    <div class="wrap site-footer__inner">
+      <div class="site-footer__brand"><img src="/assets/img/rainbot/mascot.png" width="36" height="36" alt="" /> Rainbot · Playful games for curious humans.</div>
+      <div>
+        <a href="/games/tardigrade-sim.html">Tardigrade Sim</a>
+        <a href="/about.html">About</a>
+        <a href="/press.html">Press</a>
+        <a href="/privacy.html">Privacy</a>
+        <a data-contact-mailto href="mailto:hello@rainbot.games">Contact</a>
+      </div>
     </div>
-    <div class="site-footer__status">Browser arcade · Free to play</div>
   </footer>
-
-  <script src="assets/js/ads.js?v=20260627-profile-stats-1"></script>
-  <script src="assets/js/main.js?v=20260826-no-ads-1"></script>
-  <script>
-    document.querySelectorAll("[data-pro-plan]").forEach((button) => {
-      button.addEventListener("click", () => openProModal(button.dataset.proPlan));
-    });
-  </script>
+  <script src="/assets/js/site.js"></script>
 </body>
 </html>

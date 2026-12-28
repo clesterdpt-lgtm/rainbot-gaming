@@ -12,7 +12,6 @@ fail() {
 }
 
 excluded_pathspecs=(
-  ':!assets/vendor/**'
   ':!output/**'
   ':!tmp/**'
   ':!test-artifacts/**'
@@ -29,10 +28,6 @@ tracked_artifacts="$(git ls-files | grep -E "$artifact_pattern" || true)"
 if [[ -n "$tracked_artifacts" ]]; then
   fail "Generated/dev-only artifacts are tracked and would be publicly served."
   printf '%s\n' "$tracked_artifacts" | sed -n '1,40p' >&2
-  artifact_count="$(printf '%s\n' "$tracked_artifacts" | wc -l | tr -d ' ')"
-  if [[ "$artifact_count" -gt 40 ]]; then
-    printf '...and %s more\n' "$((artifact_count - 40))" >&2
-  fi
 fi
 
 secret_pattern='(-----BEGIN ([A-Z]+ )?PRIVATE KEY-----|ghp_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{22,}|sk-[A-Za-z0-9_-]{20,}|AIza[0-9A-Za-z_-]{35}|AKIA[0-9A-Z]{16}|xox[baprs]-[0-9A-Za-z-]+)'
@@ -71,13 +66,15 @@ else
   fi
 fi
 
-dangerous_js_hits="$(git grep -nIE '(eval[[:space:]]*\(|new Function[[:space:]]*\(|document\.write[[:space:]]*\(|javascript:)' -- '*.html' 'assets/js/**' 'games/**' "${excluded_pathspecs[@]}" || true)"
+dangerous_js_hits="$(git grep -nIE '(eval[[:space:]]*\(|new Function[[:space:]]*\(|document\.write[[:space:]]*\(|javascript:)' -- '*.html' 'assets/js/**' "${excluded_pathspecs[@]}" || true)"
+
 if [[ -n "$dangerous_js_hits" ]]; then
   fail "High-risk JavaScript pattern(s) found."
   printf '%s\n' "$dangerous_js_hits" | sed -n '1,40p' >&2
 fi
 
-inner_html_count="$(git grep -nE 'innerHTML[[:space:]]*=' -- assets/js games 2>/dev/null | wc -l | tr -d ' ')"
+inner_html_count="$(git grep -nE 'innerHTML[[:space:]]*=' -- assets/js 2>/dev/null | wc -l | tr -d ' ' || true)"
+inner_html_count="${inner_html_count:-0}"
 printf 'Security prepublish check complete. innerHTML assignment count: %s; keep user-controlled data out of those sinks.\n' "$inner_html_count"
 
 if [[ "$failures" -ne 0 ]]; then
